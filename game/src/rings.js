@@ -63,7 +63,8 @@ export function updateRings(rings, seconds) {
 
 export function joined(rings) { return rings.every((ring) => ring.settled); }
 export function joinProgress(rings) {
-  return rings.reduce((sum, ring) => sum + Math.max(0, 1 - Math.abs(wrap(ring.angle)) / Math.PI), 0) / rings.length;
+  const joiningWindow = 0.68;
+  return rings.reduce((sum, ring) => sum + Math.max(0, 1 - Math.abs(wrap(ring.angle)) / joiningWindow), 0) / rings.length;
 }
 
 export function stageRings(rings, angles, settled = false) {
