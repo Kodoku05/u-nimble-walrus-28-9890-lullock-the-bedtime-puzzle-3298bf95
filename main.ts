@@ -1,7 +1,7 @@
 import { cpSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildDossier, type DossierCaps } from './game/vendor/makefun-game.ts';
+import { buildDossier, type DossierCaps } from './vendor/makefun-game.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const output = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
