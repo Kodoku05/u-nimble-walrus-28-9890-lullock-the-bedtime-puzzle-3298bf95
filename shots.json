@@ -1,0 +1,6 @@
+[
+  { "name": "1-opening.jpg", "query": "?shot=opening&seed=1" },
+  { "name": "2-dimming.jpg", "query": "?shot=dimming&seed=1" },
+  { "name": "3-breathing.jpg", "query": "?shot=breathing&seed=1" },
+  { "name": "4-rest.jpg", "query": "?shot=rest&seed=1" }
+]
